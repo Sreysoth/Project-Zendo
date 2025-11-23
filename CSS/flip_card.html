@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    .container{
+        width: 100%;
+        height: 100vh;
+        background-color: blueviolet;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+
+    }
+    .card{
+        width:500px ;
+        height: 600px;       
+        /* background-color: brown; */
+        perspective: 1000px;
+    }
+    .card-inner{
+        width: 100%;
+        height: 100%;
+        background-color: aqua;
+       
+        transform-style:preserve-3d ;
+        transition: all 0.5s ease;
+        position: relative;
+
+
+    }
+    .front, .back{
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        backface-visibility: hidden;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+    .card:hover .card-inner{
+        transform: rotateY(180deg);
+
+    }
+    .back{
+        transform: rotateY(180deg);
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-inner">
+                <div class="front"></div>
+                <div class="back"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+

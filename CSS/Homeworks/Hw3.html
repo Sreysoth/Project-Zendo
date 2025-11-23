@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    .container{
+        width: 700px;
+        height: 750px;
+        border: 5px solid black;      
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding:5px;
+        margin: 60px auto;
+
+    }
+    .Header,.Footer2{
+        width:100%;
+        height:10%;
+        background-color: lightgreen;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .middle{
+        width:100%;
+        height:58%;
+        display: flex;
+        justify-content: space-between;
+        
+    }
+    .left{
+        width: 30%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        
+    }
+    .Hero,.Sidebar{
+        width: 100%;
+        height: 49%;
+        background-color: rgb(164, 25, 25);
+        display: flex;
+        justify-content: center;
+    }
+    .Sidebar{
+        background-color: lightseagreen;
+    }
+    .right{
+        width: 69%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .MainContent{
+        width:100%;
+        height: 69%;
+        background-color: rgb(8, 76, 97);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        
+        
+    }
+    .ExtraContent{
+        width:100%;
+        height: 30%;
+        background-color: lightpink;
+        display: flex;
+        justify-content: center;
+    }
+    .Footer1{
+        width:100%;
+        height:19%;
+        /* background-color: lightcoral; */
+        display: flex;
+        justify-content: space-between;
+        
+    }
+    .RelatedImages,.RelatedPosts{
+        width:70%;
+        height:100%;
+        background-color: rgb(14, 14, 110);
+        display: flex;
+        justify-content: center;
+    }
+    .RelatedPosts{
+        width:29%;
+        background-color: rgb(110, 14, 14);
+        display: flex;
+        justify-content: center;
+        
+    }
+</style>
+<body>
+    <div class ="container">
+        <div class="Header"><h1>Header</h1></div>
+        <div class="middle">
+            <div class="left">
+                <div class="Hero"><h1>Hero</h1></div>
+                <div class="Sidebar"><h1>Sidebar</h1></div>
+            </div>
+            <div class="right">
+                <div class="MainContent">
+                    <h1>Main Content</h1>
+                    <p> Lorem ipsum dolor sit amet, 
+                        consectetur adipisicing elit. 
+                        Et illum vero repudiandae natus 
+                        obcaecati qui provident quibusdam 
+                        beatae. Unde beatae provident laudantium exercitationem,
+                         porro earum deleniti cumque adipisci accusamus aliquid?</p>
+                </div>
+                <div class ="ExtraContent"><h1>Extra Content</h1></div>
+            </div>
+        </div>
+        <div class="Footer1">
+            <div class="RelatedImages"><h1>Related Images</h1></div>
+            <div class="RelatedPosts"><h1>Related Posts</h1></div>
+        </div>
+        <div class="Footer2"><h1>Footer</h1></div>
+
+    </div>
+</body>
+</html>

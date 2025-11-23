@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* color: aliceblue; */
+}
+body{
+    height: 100vh;
+    background-image: url(https://printablegraphics.in/wp-content/uploads/2018/01/Abstract-Html-background-image.jpg);
+    background-position: center;
+    background-repeat:no-repeat ;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    color: aliceblue;
+    align-items: center;
+    text-shadow: 1px 1px rgb(131, 183, 228);
+    
+}
+.container{
+    width: 400px;
+    height: 450px;
+    /* background-color: lightgrey; */
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 19px 38px rgba(0,0,0,0.30), 0 15px 12px rgba(0,0,0,0.22);
+    backdrop-filter: blur(5px);
+    
+   
+}
+.form_group{
+    width: 100%;
+    margin: 30px;
+    margin-left: 25px;
+}  
+ .input{
+    width: 80%;
+    padding: 10px 30px;
+    margin-bottom:30px ;
+    border-radius: 20px;
+    border: none;
+ }
+.checkbox{
+    margin-left: 30px;
+}
+
+.bnt_check{
+    display:flex ;
+    justify-content: space-between;
+    font-size: 16px;
+    margin-bottom: 20px;
+
+}
+button{
+    margin-top: 10px;
+    width: 80%;
+    margin-left: 30px;
+    border-radius: 20px;
+    padding: 10px 20px;
+
+}
+button:hover{
+    background-color:red ;
+    color: aliceblue;
+}
+
+
